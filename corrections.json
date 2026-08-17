@@ -1,0 +1,292 @@
+{
+  "generated": "2026-08-17",
+  "baseline": "results_firstpass.json (frozen before any verification)",
+  "sample": {
+    "apps": 20,
+    "group_a_flagged": 10,
+    "group_b_high_confidence": 10,
+    "claims_per_app": 4,
+    "claims_checked": 80
+  },
+  "accuracy": {
+    "overall": 0.925,
+    "group_a": 0.875,
+    "group_b": 0.975,
+    "correct": 74,
+    "wrong": 6,
+    "per_claim": {
+      "mcp_exists": 1.0,
+      "auth_methods": 0.95,
+      "self_serve_or_gated": 0.9,
+      "main_blocker": 0.85
+    }
+  },
+  "confidence_movement": {
+    "group_a": [
+      0.5,
+      0.89
+    ],
+    "group_b": [
+      0.86,
+      0.93
+    ]
+  },
+  "schema_changes": [
+    {
+      "field": "self_serve_or_gated",
+      "change": "added 'partial' value",
+      "reason": "binary field could not express 'dev access self-serve, production gated'",
+      "apps_affected": [
+        "31",
+        "28"
+      ]
+    },
+    {
+      "field": "mcp_exists -> mcp",
+      "change": "boolean split into first_party/community/none/unresolved",
+      "reason": "boolean could not distinguish a vendor-built server from a community one",
+      "apps_reclassified": 53
+    }
+  ],
+  "claim_errors": [
+    {
+      "id": "1",
+      "name": "Salesforce",
+      "field": "main_blocker",
+      "before": "Connected App + OAuth setup and per-org instance URLs add integration complexity",
+      "after": "External Client App (formerly Connected App, renamed Spring '26) + OAuth setup and per-org instance URLs add integration complexity",
+      "error_type": "staleness",
+      "counted_as_claim_error": true,
+      "verification_method": "human_browser",
+      "evidence_url": "https://developer.salesforce.com/docs"
+    },
+    {
+      "id": "28",
+      "name": "WhatsApp Business",
+      "field": "self_serve_or_gated",
+      "before": "gated",
+      "after": "partial",
+      "error_type": "schema_limitation",
+      "counted_as_claim_error": true,
+      "verification_method": "human_browser",
+      "evidence_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started"
+    },
+    {
+      "id": "31",
+      "name": "Google Ads",
+      "field": "self_serve_or_gated",
+      "before": "gated",
+      "after": "partial",
+      "error_type": "staleness",
+      "counted_as_claim_error": true,
+      "verification_method": "second_agent_web_search",
+      "evidence_url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels"
+    },
+    {
+      "id": "31",
+      "name": "Google Ads",
+      "field": "main_blocker",
+      "before": "developer-token access review; test accounts work self-serve but production API access is gated",
+      "after": "Explorer Access (launched Feb 2026) is auto-granted with no formal review and allows production calls up to 2,880 operations/day; Basic (~2 day review) and Standard (~10 day review) access remain gated. API is free at all levels",
+      "error_type": "staleness",
+      "counted_as_claim_error": true,
+      "verification_method": "second_agent_web_search",
+      "evidence_url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels"
+    },
+    {
+      "id": "49",
+      "name": "Amazon Selling Partner",
+      "field": "main_blocker",
+      "before": "developer registration review (Solution Provider Portal) \u2014 approval can take weeks and requires a professional seller account and security questionnaire",
+      "after": "SP-API developer registration: identity verification + role approval via Solution Provider Portal before production access",
+      "error_type": "unsupported_specifics",
+      "counted_as_claim_error": true,
+      "verification_method": "agent_recheck_live_fetch",
+      "evidence_url": "https://developer-docs.amazon.com/sp-api/docs/sp-api-registration-overview"
+    },
+    {
+      "id": "91",
+      "name": "NotebookLM",
+      "field": "auth_methods",
+      "before": [
+        "none_public"
+      ],
+      "after": [
+        "oauth2"
+      ],
+      "error_type": "staleness",
+      "counted_as_claim_error": true,
+      "verification_method": "second_agent_web_search",
+      "evidence_url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview"
+    }
+  ],
+  "all_field_changes": [
+    {
+      "id": "1",
+      "name": "Salesforce",
+      "field": "main_blocker",
+      "before": "Connected App + OAuth setup and per-org instance URLs add integration complexity",
+      "after": "External Client App (formerly Connected App, renamed Spring '26) + OAuth setup and per-org instance URLs add integration complexity",
+      "error_type": "staleness",
+      "counted_as_claim_error": true,
+      "verification_method": "human_browser",
+      "evidence_url": "https://developer.salesforce.com/docs"
+    },
+    {
+      "id": "28",
+      "name": "WhatsApp Business",
+      "field": "self_serve_or_gated",
+      "before": "gated",
+      "after": "partial",
+      "error_type": "schema_limitation",
+      "counted_as_claim_error": true,
+      "verification_method": "human_browser",
+      "evidence_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started"
+    },
+    {
+      "id": "28",
+      "name": "WhatsApp Business",
+      "field": "main_blocker",
+      "before": "Meta business verification + message-template review gate production use",
+      "after": "dev access is self-serve (free Meta app, test number, access tokens) but production requires Meta business verification + message-template review",
+      "error_type": "taxonomy_change",
+      "counted_as_claim_error": false,
+      "verification_method": "human_browser",
+      "evidence_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started"
+    },
+    {
+      "id": "31",
+      "name": "Google Ads",
+      "field": "self_serve_or_gated",
+      "before": "gated",
+      "after": "partial",
+      "error_type": "staleness",
+      "counted_as_claim_error": true,
+      "verification_method": "second_agent_web_search",
+      "evidence_url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels"
+    },
+    {
+      "id": "31",
+      "name": "Google Ads",
+      "field": "main_blocker",
+      "before": "developer-token access review; test accounts work self-serve but production API access is gated",
+      "after": "Explorer Access (launched Feb 2026) is auto-granted with no formal review and allows production calls up to 2,880 operations/day; Basic (~2 day review) and Standard (~10 day review) access remain gated. API is free at all levels",
+      "error_type": "staleness",
+      "counted_as_claim_error": true,
+      "verification_method": "second_agent_web_search",
+      "evidence_url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels"
+    },
+    {
+      "id": "31",
+      "name": "Google Ads",
+      "field": "buildability_verdict",
+      "before": "medium",
+      "after": "easy",
+      "error_type": "staleness",
+      "counted_as_claim_error": false,
+      "verification_method": "second_agent_web_search",
+      "evidence_url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels"
+    },
+    {
+      "id": "49",
+      "name": "Amazon Selling Partner",
+      "field": "main_blocker",
+      "before": "developer registration review (Solution Provider Portal) \u2014 approval can take weeks and requires a professional seller account and security questionnaire",
+      "after": "SP-API developer registration: identity verification + role approval via Solution Provider Portal before production access",
+      "error_type": "unsupported_specifics",
+      "counted_as_claim_error": true,
+      "verification_method": "agent_recheck_live_fetch",
+      "evidence_url": "https://developer-docs.amazon.com/sp-api/docs/sp-api-registration-overview"
+    },
+    {
+      "id": "53",
+      "name": "Ahrefs",
+      "field": "main_blocker",
+      "before": "full API access is Enterprise-plan only \u2014 expensive gate for a general integration",
+      "after": "full API access is Enterprise-plan only (free test queries available without Enterprise) \u2014 expensive gate for a general integration",
+      "error_type": "taxonomy_change",
+      "counted_as_claim_error": false,
+      "verification_method": "agent_recheck_live_fetch",
+      "evidence_url": "https://ahrefs.com/api"
+    },
+    {
+      "id": "74",
+      "name": "Jira",
+      "field": "auth_methods",
+      "before": [
+        "oauth2",
+        "api_key",
+        "basic"
+      ],
+      "after": [
+        "oauth2",
+        "api_key",
+        "basic",
+        "jwt"
+      ],
+      "error_type": "taxonomy_change",
+      "counted_as_claim_error": false,
+      "verification_method": "human_browser",
+      "evidence_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/#authentication"
+    },
+    {
+      "id": "78",
+      "name": "Coda",
+      "field": "main_blocker",
+      "before": "product rebrand (Coda \u2192 Superhuman Docs) may mean API naming/domain churn",
+      "after": "rebrand already live in docs (Coda \u2192 Superhuman Docs API) \u2014 expect naming/domain churn and possible endpoint migration",
+      "error_type": "taxonomy_change",
+      "counted_as_claim_error": false,
+      "verification_method": "agent_recheck_live_fetch",
+      "evidence_url": "https://coda.io/developers/apis/v1"
+    },
+    {
+      "id": "86",
+      "name": "QuickBooks",
+      "field": "main_blocker",
+      "before": "production keys require completing Intuit's app assessment questionnaire; sandbox is instant",
+      "after": "production access runs through the Intuit App Partner Program with tiered pricing: writes free, reads metered, free Builder tier at 500K reads/month; dev account + sandbox are instant",
+      "error_type": "taxonomy_change",
+      "counted_as_claim_error": false,
+      "verification_method": "second_agent_web_search",
+      "evidence_url": "https://developer.intuit.com"
+    },
+    {
+      "id": "91",
+      "name": "NotebookLM",
+      "field": "auth_methods",
+      "before": [
+        "none_public"
+      ],
+      "after": [
+        "oauth2"
+      ],
+      "error_type": "staleness",
+      "counted_as_claim_error": true,
+      "verification_method": "second_agent_web_search",
+      "evidence_url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview"
+    },
+    {
+      "id": "91",
+      "name": "NotebookLM",
+      "field": "main_blocker",
+      "before": "no public NotebookLM API \u2014 only enterprise/Agentspace surface behind Google Cloud contracts",
+      "after": "no consumer/self-serve path \u2014 Enterprise API only, behind Google Cloud (Agentspace) contracts",
+      "error_type": "taxonomy_change",
+      "counted_as_claim_error": false,
+      "verification_method": "second_agent_web_search",
+      "evidence_url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview"
+    },
+    {
+      "id": "91",
+      "name": "NotebookLM",
+      "field": "buildability_verdict",
+      "before": "blocked",
+      "after": "hard",
+      "error_type": "staleness",
+      "counted_as_claim_error": false,
+      "verification_method": "second_agent_web_search",
+      "evidence_url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview"
+    }
+  ]
+}

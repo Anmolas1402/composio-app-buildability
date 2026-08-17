@@ -1,0 +1,910 @@
+{
+  "8": {
+    "source_url": "https://close.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/8_Close.txt",
+    "chars": 6543,
+    "name": "Close",
+    "hint_url": "https://close.com"
+  },
+  "5": {
+    "source_url": "https://twenty.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/5_Twenty.txt",
+    "chars": 11650,
+    "name": "Twenty",
+    "hint_url": "https://twenty.com"
+  },
+  "4": {
+    "source_url": "https://attio.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/4_Attio.txt",
+    "chars": 11593,
+    "name": "Attio",
+    "hint_url": "https://attio.com"
+  },
+  "13": {
+    "source_url": "https://developers.freshdesk.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/13_Freshdesk.txt",
+    "chars": 1010,
+    "name": "Freshdesk",
+    "hint_url": "https://freshdesk.com"
+  },
+  "3": {
+    "source_url": "https://developers.pipedrive.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/3_Pipedrive.txt",
+    "chars": 2564,
+    "name": "Pipedrive",
+    "hint_url": "https://pipedrive.com"
+  },
+  "10": {
+    "source_url": "https://api.docs.dealcloud.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/10_DealCloud.txt",
+    "chars": 1808,
+    "name": "DealCloud",
+    "hint_url": "https://api.docs.dealcloud.com"
+  },
+  "6": {
+    "source_url": "https://developers.podio.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/6_Podio.txt",
+    "chars": 2282,
+    "name": "Podio",
+    "hint_url": "https://podio.com"
+  },
+  "9": {
+    "source_url": "https://developer.copper.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/9_Copper.txt",
+    "chars": 5570,
+    "name": "Copper",
+    "hint_url": "https://copper.com"
+  },
+  "12": {
+    "source_url": "https://developers.intercom.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/12_Intercom.txt",
+    "chars": 2236,
+    "name": "Intercom",
+    "hint_url": "https://intercom.com"
+  },
+  "15": {
+    "source_url": "https://docs.usepylon.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/15_Pylon.txt",
+    "chars": 2618,
+    "name": "Pylon",
+    "hint_url": "https://usepylon.com"
+  },
+  "14": {
+    "source_url": "https://front.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/14_Front.txt",
+    "chars": 6748,
+    "name": "Front",
+    "hint_url": "https://front.com"
+  },
+  "16": {
+    "source_url": "https://liveagent.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/16_LiveAgent.txt",
+    "chars": 15242,
+    "name": "LiveAgent",
+    "hint_url": "https://liveagent.com"
+  },
+  "19": {
+    "source_url": "https://developers.gorgias.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/19_Gorgias.txt",
+    "chars": 1270,
+    "name": "Gorgias",
+    "hint_url": "https://gorgias.com"
+  },
+  "11": {
+    "source_url": "https://developer.zendesk.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/11_Zendesk.txt",
+    "chars": 4553,
+    "name": "Zendesk",
+    "hint_url": "https://zendesk.com"
+  },
+  "17": {
+    "source_url": "https://docs.plain.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/17_Plain.txt",
+    "chars": 3476,
+    "name": "Plain",
+    "hint_url": "https://plain.com"
+  },
+  "20": {
+    "source_url": "https://developer.gladly.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/20_Gladly.txt",
+    "chars": 1635,
+    "name": "Gladly",
+    "hint_url": "https://gladly.com"
+  },
+  "2": {
+    "source_url": "https://hubspot.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/2_HubSpot.txt",
+    "chars": 14016,
+    "name": "HubSpot",
+    "hint_url": "https://hubspot.com"
+  },
+  "22": {
+    "source_url": "https://twilio.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/22_Twilio.txt",
+    "chars": 25495,
+    "name": "Twilio",
+    "hint_url": "https://twilio.com"
+  },
+  "26": {
+    "source_url": "https://docs.discord.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/26_Discord.txt",
+    "chars": 2140,
+    "name": "Discord",
+    "hint_url": "https://discord.com"
+  },
+  "18": {
+    "source_url": "https://helpscout.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/18_Help_Scout.txt",
+    "chars": 5669,
+    "name": "Help Scout",
+    "hint_url": "https://helpscout.com"
+  },
+  "21": {
+    "source_url": "https://slack.com/api",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/21_Slack.txt",
+    "chars": 2134,
+    "name": "Slack",
+    "hint_url": "https://slack.com"
+  },
+  "7": {
+    "source_url": "https://zoho.com/crm",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/7_Zoho_CRM.txt",
+    "chars": 5627,
+    "name": "Zoho CRM",
+    "hint_url": "https://zoho.com/crm"
+  },
+  "27": {
+    "source_url": "https://core.telegram.org",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/27_Telegram.txt",
+    "chars": 18817,
+    "name": "Telegram",
+    "hint_url": "https://core.telegram.org"
+  },
+  "29": {
+    "source_url": "https://developers.aircall.io",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/29_Aircall.txt",
+    "chars": 511,
+    "name": "Aircall",
+    "hint_url": "https://aircall.io"
+  },
+  "30": {
+    "source_url": "https://developer.vonage.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/30_Vonage.txt",
+    "chars": 10909,
+    "name": "Vonage",
+    "hint_url": "https://developer.vonage.com"
+  },
+  "28": {
+    "source_url": "https://developers.facebook.com/docs/whatsapp",
+    "docs_like": false,
+    "fetch_failed": true,
+    "error": "HTTPError: 400 Client Error: Bad Request for url: https://developers.facebook.com/docs/whatsapp",
+    "page_file": null,
+    "chars": 0,
+    "name": "WhatsApp Business",
+    "hint_url": "https://developers.facebook.com/docs/whatsapp"
+  },
+  "35": {
+    "source_url": "https://mailchimp.com/developer",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/35_Mailchimp.txt",
+    "chars": 2871,
+    "name": "Mailchimp",
+    "hint_url": "https://mailchimp.com/developer"
+  },
+  "1": {
+    "source_url": "https://salesforce.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/1_Salesforce.txt",
+    "chars": 28938,
+    "name": "Salesforce",
+    "hint_url": "https://salesforce.com"
+  },
+  "36": {
+    "source_url": "https://developers.klaviyo.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/36_Klaviyo.txt",
+    "chars": 4752,
+    "name": "Klaviyo",
+    "hint_url": "https://developers.klaviyo.com"
+  },
+  "34": {
+    "source_url": "https://highlevel.stoplight.io",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/34_GoHighLevel.txt",
+    "chars": 9,
+    "name": "GoHighLevel",
+    "hint_url": "https://highlevel.stoplight.io"
+  },
+  "32": {
+    "source_url": "https://developers.facebook.com/docs/marketing-apis",
+    "docs_like": false,
+    "fetch_failed": true,
+    "error": "HTTPError: 400 Client Error: Bad Request for url: https://developers.facebook.com/docs/marketing-api",
+    "page_file": null,
+    "chars": 0,
+    "name": "Meta Ads",
+    "hint_url": "https://developers.facebook.com/docs/marketing-apis"
+  },
+  "33": {
+    "source_url": "https://learn.microsoft.com/linkedin/marketing",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/33_LinkedIn_Ads.txt",
+    "chars": 4096,
+    "name": "LinkedIn Ads",
+    "hint_url": "https://learn.microsoft.com/linkedin/marketing"
+  },
+  "38": {
+    "source_url": "https://developers.pinterest.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/38_Pinterest.txt",
+    "chars": 1582,
+    "name": "Pinterest",
+    "hint_url": "https://developers.pinterest.com"
+  },
+  "23": {
+    "source_url": "https://zoho.com/cliq",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/23_Zoho_Cliq.txt",
+    "chars": 5031,
+    "name": "Zoho Cliq",
+    "hint_url": "https://zoho.com/cliq"
+  },
+  "42": {
+    "source_url": "https://woocommerce.com/document/woocommerce-rest-api",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/42_WooCommerce.txt",
+    "chars": 5436,
+    "name": "WooCommerce",
+    "hint_url": "https://woocommerce.com/document/woocommerce-rest-api"
+  },
+  "41": {
+    "source_url": "https://shopify.dev/api",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/41_Shopify.txt",
+    "chars": 11733,
+    "name": "Shopify",
+    "hint_url": "https://shopify.dev"
+  },
+  "43": {
+    "source_url": "https://developer.bigcommerce.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/43_BigCommerce.txt",
+    "chars": 17358,
+    "name": "BigCommerce",
+    "hint_url": "https://developer.bigcommerce.com"
+  },
+  "39": {
+    "source_url": "https://developers.facebook.com/docs/threads",
+    "docs_like": false,
+    "fetch_failed": true,
+    "error": "HTTPError: 400 Client Error: Bad Request for url: https://developers.facebook.com/docs/threads",
+    "page_file": null,
+    "chars": 0,
+    "name": "Threads",
+    "hint_url": "https://developers.facebook.com/docs/threads"
+  },
+  "37": {
+    "source_url": "https://developer.systeme.io",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/37_systeme_io.txt",
+    "chars": 10177,
+    "name": "systeme.io",
+    "hint_url": "https://systeme.io"
+  },
+  "46": {
+    "source_url": "https://developers.squarespace.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/46_Squarespace.txt",
+    "chars": 2077,
+    "name": "Squarespace",
+    "hint_url": "https://developers.squarespace.com"
+  },
+  "40": {
+    "source_url": "https://sendgrid.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/40_SendGrid.txt",
+    "chars": 17469,
+    "name": "SendGrid",
+    "hint_url": "https://sendgrid.com"
+  },
+  "25": {
+    "source_url": "https://pumble.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/25_Pumble.txt",
+    "chars": 7562,
+    "name": "Pumble",
+    "hint_url": "https://pumble.com"
+  },
+  "47": {
+    "source_url": "https://api-docs.ecwid.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/47_Ecwid.txt",
+    "chars": 2955,
+    "name": "Ecwid",
+    "hint_url": "https://api-docs.ecwid.com"
+  },
+  "49": {
+    "source_url": "https://developer-docs.amazon.com/sp-api",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/49_Amazon_Selling_Partner.txt",
+    "chars": 5815,
+    "name": "Amazon Selling Partner",
+    "hint_url": "https://developer-docs.amazon.com/sp-api"
+  },
+  "53": {
+    "source_url": "https://ahrefs.com/api",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/53_Ahrefs.txt",
+    "chars": 3516,
+    "name": "Ahrefs",
+    "hint_url": "https://ahrefs.com/api"
+  },
+  "52": {
+    "source_url": "https://seranking.com/api",
+    "docs_like": false,
+    "fetch_failed": true,
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://seranking.com/api",
+    "page_file": null,
+    "chars": 0,
+    "name": "SE Ranking",
+    "hint_url": "https://seranking.com/api"
+  },
+  "31": {
+    "source_url": "https://developers.google.com/google-ads",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/31_Google_Ads.txt",
+    "chars": 2259,
+    "name": "Google Ads",
+    "hint_url": "https://developers.google.com/google-ads"
+  },
+  "55": {
+    "source_url": "https://docs.apify.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/55_Apify.txt",
+    "chars": 3969,
+    "name": "Apify",
+    "hint_url": "https://docs.apify.com"
+  },
+  "51": {
+    "source_url": "https://docs.dataforseo.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/51_DataForSEO.txt",
+    "chars": 13247,
+    "name": "DataForSEO",
+    "hint_url": "https://docs.dataforseo.com"
+  },
+  "48": {
+    "source_url": "https://gumroad.com/api",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/48_Gumroad.txt",
+    "chars": 3,
+    "name": "Gumroad",
+    "hint_url": "https://gumroad.com/api"
+  },
+  "57": {
+    "source_url": "https://brightdata.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/57_Bright_Data.txt",
+    "chars": 10060,
+    "name": "Bright Data",
+    "hint_url": "https://brightdata.com"
+  },
+  "54": {
+    "source_url": "https://docs.mrscraper.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/54_MrScraper.txt",
+    "chars": 5739,
+    "name": "MrScraper",
+    "hint_url": "https://docs.mrscraper.com"
+  },
+  "56": {
+    "source_url": "https://firecrawl.dev",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/56_Firecrawl.txt",
+    "chars": 19488,
+    "name": "Firecrawl",
+    "hint_url": "https://firecrawl.dev"
+  },
+  "62": {
+    "source_url": "https://vercel.com/docs/rest-api",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/62_Vercel.txt",
+    "chars": 4799,
+    "name": "Vercel",
+    "hint_url": "https://vercel.com/docs/rest-api"
+  },
+  "44": {
+    "source_url": "https://developer.salesforce.com/docs/commerce",
+    "docs_like": false,
+    "fetch_failed": true,
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://developer.salesforce.com/docs/commerce",
+    "page_file": null,
+    "chars": 0,
+    "name": "Salesforce Commerce Cloud",
+    "hint_url": "https://developer.salesforce.com/docs/commerce"
+  },
+  "61": {
+    "source_url": "https://docs.github.com/rest",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/61_GitHub.txt",
+    "chars": 5951,
+    "name": "GitHub",
+    "hint_url": "https://docs.github.com/rest"
+  },
+  "58": {
+    "source_url": "https://developer.github.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/58_Sherlock.txt",
+    "chars": 1704,
+    "name": "Sherlock",
+    "hint_url": "https://github.com/sherlock-project/sherlock"
+  },
+  "63": {
+    "source_url": "https://docs.netlify.com/api",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/63_Netlify.txt",
+    "chars": 30000,
+    "name": "Netlify",
+    "hint_url": "https://docs.netlify.com/api"
+  },
+  "65": {
+    "source_url": "https://supabase.com/docs",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/65_Supabase.txt",
+    "chars": 3416,
+    "name": "Supabase",
+    "hint_url": "https://supabase.com/docs"
+  },
+  "64": {
+    "source_url": "https://developers.cloudflare.com/api",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/64_Cloudflare.txt",
+    "chars": 30000,
+    "name": "Cloudflare",
+    "hint_url": "https://developers.cloudflare.com/api"
+  },
+  "70": {
+    "source_url": "https://docs.sentry.io/api",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/70_Sentry.txt",
+    "chars": 2017,
+    "name": "Sentry",
+    "hint_url": "https://docs.sentry.io/api"
+  },
+  "59": {
+    "source_url": "https://docs.waterfall.io",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/59_Waterfall_io.txt",
+    "chars": 3230,
+    "name": "Waterfall.io",
+    "hint_url": "https://waterfall.io"
+  },
+  "69": {
+    "source_url": "https://docs.datadoghq.com/api",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/69_Datadog.txt",
+    "chars": 30000,
+    "name": "Datadog",
+    "hint_url": "https://docs.datadoghq.com/api"
+  },
+  "71": {
+    "source_url": "https://developers.notion.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/71_Notion.txt",
+    "chars": 7626,
+    "name": "Notion",
+    "hint_url": "https://developers.notion.com"
+  },
+  "68": {
+    "source_url": "https://mongodb.com/docs/atlas/api",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/68_MongoDB_Atlas.txt",
+    "chars": 13138,
+    "name": "MongoDB Atlas",
+    "hint_url": "https://mongodb.com/docs/atlas/api"
+  },
+  "73": {
+    "source_url": "https://developers.linear.app",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/73_Linear.txt",
+    "chars": 1601,
+    "name": "Linear",
+    "hint_url": "https://developers.linear.app"
+  },
+  "75": {
+    "source_url": "https://developers.asana.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/75_Asana.txt",
+    "chars": 1842,
+    "name": "Asana",
+    "hint_url": "https://developers.asana.com"
+  },
+  "76": {
+    "source_url": "https://developer.monday.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/76_Monday_com.txt",
+    "chars": 4623,
+    "name": "Monday.com",
+    "hint_url": "https://developer.monday.com"
+  },
+  "72": {
+    "source_url": "https://airtable.com/developers",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/72_Airtable.txt",
+    "chars": 4080,
+    "name": "Airtable",
+    "hint_url": "https://airtable.com/developers"
+  },
+  "60": {
+    "source_url": "https://clay.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/60_Clay.txt",
+    "chars": 17618,
+    "name": "Clay",
+    "hint_url": "https://clay.com"
+  },
+  "77": {
+    "source_url": "https://clickup.com/api",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/77_ClickUp.txt",
+    "chars": 767,
+    "name": "ClickUp",
+    "hint_url": "https://clickup.com/api"
+  },
+  "67": {
+    "source_url": "https://docs.snowflake.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/67_Snowflake.txt",
+    "chars": 3951,
+    "name": "Snowflake",
+    "hint_url": "https://docs.snowflake.com"
+  },
+  "78": {
+    "source_url": "https://coda.io/developers",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/78_Coda.txt",
+    "chars": 30000,
+    "name": "Coda",
+    "hint_url": "https://coda.io/developers"
+  },
+  "79": {
+    "source_url": "https://smartsheet.com/developers",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/79_Smartsheet.txt",
+    "chars": 1646,
+    "name": "Smartsheet",
+    "hint_url": "https://smartsheet.com/developers"
+  },
+  "66": {
+    "source_url": "https://neo4j.com/api",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/66_Neo4j.txt",
+    "chars": 30000,
+    "name": "Neo4j",
+    "hint_url": "https://neo4j.com/docs/api"
+  },
+  "83": {
+    "source_url": "https://binance-docs.github.io",
+    "docs_like": false,
+    "fetch_failed": true,
+    "error": "SSLError: HTTPSConnectionPool(host='binance-docs.github.io', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1028)')))",
+    "page_file": null,
+    "chars": 0,
+    "name": "Binance",
+    "hint_url": "https://binance-docs.github.io"
+  },
+  "82": {
+    "source_url": "https://plaid.com/docs",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/82_Plaid.txt",
+    "chars": 5264,
+    "name": "Plaid",
+    "hint_url": "https://plaid.com/docs"
+  },
+  "74": {
+    "source_url": "https://developer.atlassian.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/74_Jira.txt",
+    "chars": 391,
+    "name": "Jira",
+    "hint_url": "https://developer.atlassian.com"
+  },
+  "81": {
+    "source_url": "https://stripe.com/docs/api",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/81_Stripe.txt",
+    "chars": 8616,
+    "name": "Stripe",
+    "hint_url": "https://stripe.com/docs/api"
+  },
+  "87": {
+    "source_url": "https://developer.xero.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/87_Xero.txt",
+    "chars": 5630,
+    "name": "Xero",
+    "hint_url": "https://developer.xero.com"
+  },
+  "90": {
+    "source_url": "https://pitchbook.com",
+    "docs_like": false,
+    "fetch_failed": true,
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://pitchbook.com/",
+    "page_file": null,
+    "chars": 0,
+    "name": "PitchBook",
+    "hint_url": "https://pitchbook.com"
+  },
+  "91": {
+    "source_url": "https://cloud.google.com/gemini",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/91_NotebookLM.txt",
+    "chars": 30000,
+    "name": "NotebookLM",
+    "hint_url": "https://cloud.google.com/gemini"
+  },
+  "80": {
+    "source_url": "https://help.getharvest.com/api-v2",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/80_Harvest.txt",
+    "chars": 1356,
+    "name": "Harvest",
+    "hint_url": "https://help.getharvest.com/api-v2"
+  },
+  "89": {
+    "source_url": "https://docs.ramp.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/89_Ramp.txt",
+    "chars": 949,
+    "name": "Ramp",
+    "hint_url": "https://docs.ramp.com"
+  },
+  "88": {
+    "source_url": "https://developer.brex.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/88_Brex.txt",
+    "chars": 2191,
+    "name": "Brex",
+    "hint_url": "https://developer.brex.com"
+  },
+  "50": {
+    "source_url": "https://fanbasis.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/50_fanbasis.txt",
+    "chars": 6575,
+    "name": "fanbasis",
+    "hint_url": "https://fanbasis.com"
+  },
+  "95": {
+    "source_url": "https://docs.reducto.ai",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/95_Reducto.txt",
+    "chars": 5432,
+    "name": "Reducto",
+    "hint_url": "https://reducto.ai"
+  },
+  "96": {
+    "source_url": "https://docs.devin.ai",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/96_Devin.txt",
+    "chars": 7767,
+    "name": "Devin",
+    "hint_url": "https://docs.devin.ai"
+  },
+  "85": {
+    "source_url": "https://ipayx.ai/docs",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/85_iPayX.txt",
+    "chars": 59,
+    "name": "iPayX",
+    "hint_url": "https://ipayx.ai/docs"
+  },
+  "93": {
+    "source_url": "https://fathom.video",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/93_Fathom.txt",
+    "chars": 7327,
+    "name": "Fathom",
+    "hint_url": "https://fathom.video"
+  },
+  "94": {
+    "source_url": "https://docs.consensus.app",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/94_Consensus.txt",
+    "chars": 3682,
+    "name": "Consensus",
+    "hint_url": "https://consensus.app"
+  },
+  "99": {
+    "source_url": "https://transcriptapi.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/99_YouTube_Transcript.txt",
+    "chars": 13751,
+    "name": "YouTube Transcript",
+    "hint_url": "https://transcriptapi.com"
+  },
+  "98": {
+    "source_url": "https://developer.github.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/98_Mermaid_CLI.txt",
+    "chars": 1704,
+    "name": "Mermaid CLI",
+    "hint_url": "https://github.com/mermaid-js/mermaid-cli"
+  },
+  "100": {
+    "source_url": "https://developers.grain.com",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/100_Grain.txt",
+    "chars": 30000,
+    "name": "Grain",
+    "hint_url": "https://grain.com"
+  },
+  "97": {
+    "source_url": "https://docs.higgsfield.ai",
+    "docs_like": true,
+    "fetch_failed": false,
+    "page_file": "pages/97_higgsfield.txt",
+    "chars": 2633,
+    "name": "higgsfield",
+    "hint_url": "https://higgsfield.ai"
+  },
+  "92": {
+    "source_url": "https://help.otter.ai",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/92_Otter_AI.txt",
+    "chars": 2554,
+    "name": "Otter AI",
+    "hint_url": "https://help.otter.ai"
+  },
+  "86": {
+    "source_url": "https://developer.intuit.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/86_QuickBooks.txt",
+    "chars": 62,
+    "name": "QuickBooks",
+    "hint_url": "https://developer.intuit.com"
+  },
+  "24": {
+    "source_url": "https://open.larksuite.com",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/24_Lark.txt",
+    "chars": 9,
+    "name": "Lark",
+    "hint_url": "https://open.larksuite.com"
+  },
+  "84": {
+    "source_url": "https://paygent.com",
+    "docs_like": false,
+    "fetch_failed": true,
+    "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
+    "page_file": null,
+    "chars": 0,
+    "name": "Paygent Connect",
+    "hint_url": "https://paygent.com"
+  },
+  "45": {
+    "source_url": "https://developer.adobe.com/commerce",
+    "docs_like": false,
+    "fetch_failed": false,
+    "page_file": "pages/45_Magento.txt",
+    "chars": 1632,
+    "name": "Magento",
+    "hint_url": "https://developer.adobe.com/commerce"
+  }
+}

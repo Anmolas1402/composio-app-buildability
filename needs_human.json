@@ -1,0 +1,167 @@
+[
+  {
+    "id": "7",
+    "name": "Zoho CRM",
+    "reason": "hint page was marketing-only; assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "14",
+    "name": "Front",
+    "reason": "hint page was marketing-only; assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "16",
+    "name": "LiveAgent",
+    "reason": "hint page was marketing-only; assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "18",
+    "name": "Help Scout",
+    "reason": "hint page was marketing-only; assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "23",
+    "name": "Zoho Cliq",
+    "reason": "hint page was marketing-only; assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "24",
+    "name": "Lark",
+    "reason": "docs page is JS-rendered (only 9 chars fetched); assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "25",
+    "name": "Pumble",
+    "reason": "hint page was marketing-only; assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "32",
+    "name": "Meta Ads",
+    "reason": "fetch failed (Meta blocks scraping); assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "34",
+    "name": "GoHighLevel",
+    "reason": "Stoplight docs are JS-rendered (9 chars fetched); assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "39",
+    "name": "Threads",
+    "reason": "fetch failed (Meta blocks scraping); assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "44",
+    "name": "Salesforce Commerce Cloud",
+    "reason": "fetch failed; assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "45",
+    "name": "Magento",
+    "reason": "fetched page was a thin landing page, not API docs; assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "48",
+    "name": "Gumroad",
+    "reason": "API docs page is JS-rendered (3 chars fetched); assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "52",
+    "name": "SE Ranking",
+    "reason": "fetch failed (bot protection); assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "60",
+    "name": "Clay",
+    "reason": "marketing page only; API/MCP offerings are new and access model unclear \u2014 verify (confidence capped at 0.5)"
+  },
+  {
+    "id": "66",
+    "name": "Neo4j",
+    "reason": "fetched page was a PNG image, not docs; assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "84",
+    "name": "Paygent Connect",
+    "reason": "fetch failed; enterprise JP payment gateway assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "85",
+    "name": "iPayX",
+    "reason": "docs JS-rendered; obscure product with no verifiable public API \u2014 verify with vendor"
+  },
+  {
+    "id": "90",
+    "name": "PitchBook",
+    "reason": "fetch failed (bot protection); assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "92",
+    "name": "Otter AI",
+    "reason": "only help-center content available; no public developer program found (confidence capped at 0.5)"
+  },
+  {
+    "id": "98",
+    "name": "Mermaid CLI",
+    "reason": "fallback fetch landed on generic GitHub docs, not the repo; assessed from model knowledge (confidence capped at 0.5)"
+  },
+  {
+    "id": "1",
+    "name": "Salesforce",
+    "reason": "mcp: server exists but first_party vs community not established"
+  },
+  {
+    "id": "3",
+    "name": "Pipedrive",
+    "reason": "mcp: server exists but first_party vs community not established"
+  },
+  {
+    "id": "7",
+    "name": "Zoho CRM",
+    "reason": "mcp: server exists but first_party vs community not established"
+  },
+  {
+    "id": "11",
+    "name": "Zendesk",
+    "reason": "mcp: server exists but first_party vs community not established"
+  },
+  {
+    "id": "21",
+    "name": "Slack",
+    "reason": "mcp: server exists but first_party vs community not established"
+  },
+  {
+    "id": "22",
+    "name": "Twilio",
+    "reason": "mcp: server exists but first_party vs community not established"
+  },
+  {
+    "id": "24",
+    "name": "Lark",
+    "reason": "mcp: server exists but first_party vs community not established"
+  },
+  {
+    "id": "34",
+    "name": "GoHighLevel",
+    "reason": "mcp: server exists but first_party vs community not established"
+  },
+  {
+    "id": "66",
+    "name": "Neo4j",
+    "reason": "mcp: server exists but first_party vs community not established"
+  },
+  {
+    "id": "67",
+    "name": "Snowflake",
+    "reason": "mcp: server exists but first_party vs community not established"
+  },
+  {
+    "id": "74",
+    "name": "Jira",
+    "reason": "mcp: server exists but first_party vs community not established"
+  },
+  {
+    "id": "75",
+    "name": "Asana",
+    "reason": "mcp: server exists but first_party vs community not established"
+  }
+]

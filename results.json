@@ -1,0 +1,1980 @@
+{
+  "1": {
+    "id": "1",
+    "name": "Salesforce",
+    "category": "CRM and Sales",
+    "hint_url": "https://salesforce.com",
+    "source_url": "https://salesforce.com",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2",
+      "jwt"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST, SOAP, Bulk, and GraphQL APIs plus Apex; free Developer Edition orgs; very broad object coverage",
+    "mcp_exists": true,
+    "buildability_verdict": "medium",
+    "main_blocker": "External Client App (formerly Connected App, renamed Spring '26) + OAuth setup and per-org instance URLs add integration complexity",
+    "evidence_url": "https://developer.salesforce.com/docs",
+    "confidence": 0.85,
+    "verified_by_human": true,
+    "mcp": "unresolved"
+  },
+  "2": {
+    "id": "2",
+    "name": "HubSpot",
+    "category": "CRM and Sales",
+    "hint_url": "https://hubspot.com",
+    "source_url": "https://hubspot.com",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Large, well-documented REST API (CRM objects, marketing, tickets) with private app tokens and OAuth apps",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/oauth/working-with-oauth",
+    "confidence": 0.9,
+    "verified_by_human": true,
+    "mcp": "first_party"
+  },
+  "3": {
+    "id": "3",
+    "name": "Pipedrive",
+    "category": "CRM and Sales",
+    "hint_url": "https://pipedrive.com",
+    "source_url": "https://developers.pipedrive.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Well-documented REST API with webhooks, official Node/PHP clients, and free sandbox accounts",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developers.pipedrive.com",
+    "confidence": 0.85,
+    "mcp": "unresolved"
+  },
+  "4": {
+    "id": "4",
+    "name": "Attio",
+    "category": "CRM and Sales",
+    "hint_url": "https://attio.com",
+    "source_url": "https://attio.com",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Modern REST API + SDK; site advertises a first-party developer platform with 'Attio MCP, API, and SDK'",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developers.attio.com",
+    "confidence": 0.8,
+    "mcp": "first_party"
+  },
+  "5": {
+    "id": "5",
+    "name": "Twenty",
+    "category": "CRM and Sales",
+    "hint_url": "https://twenty.com",
+    "source_url": "https://twenty.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Open-source CRM exposing REST and GraphQL APIs; self-hosted or cloud, keys generated in-app",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "smaller ecosystem; API surface still evolving with the open-source project",
+    "evidence_url": "https://twenty.com/developers",
+    "confidence": 0.65,
+    "mcp": "none"
+  },
+  "6": {
+    "id": "6",
+    "name": "Podio",
+    "category": "CRM and Sales",
+    "hint_url": "https://podio.com",
+    "source_url": "https://developers.podio.com",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Complete REST API ('the entire Podio frontend is built on the API'), webhooks, official wrappers in 7 languages; API key from account settings",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "product is in low-investment/maintenance mode, so long-term API viability is a risk",
+    "evidence_url": "https://developers.podio.com",
+    "confidence": 0.8,
+    "mcp": "none"
+  },
+  "7": {
+    "id": "7",
+    "name": "Zoho CRM",
+    "category": "CRM and Sales",
+    "hint_url": "https://zoho.com/crm",
+    "source_url": "https://zoho.com/crm",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API (v8) with bulk/query APIs; OAuth clients created self-serve in the Zoho API Console",
+    "mcp_exists": true,
+    "buildability_verdict": "medium",
+    "main_blocker": "multi-datacenter endpoints (zoho.com/.eu/.in) and OAuth-only auth complicate a generic connector",
+    "evidence_url": "https://www.zoho.com/crm/developer/docs/",
+    "confidence": 0.5,
+    "mcp": "unresolved"
+  },
+  "8": {
+    "id": "8",
+    "name": "Close",
+    "category": "CRM and Sales",
+    "hint_url": "https://close.com",
+    "source_url": "https://close.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Documented REST API (developer.close.com) covering leads, contacts, activities, calls/SMS; site highlights ChatGPT/Claude integrations",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developer.close.com",
+    "confidence": 0.7,
+    "mcp": "first_party"
+  },
+  "9": {
+    "id": "9",
+    "name": "Copper",
+    "category": "CRM and Sales",
+    "hint_url": "https://copper.com",
+    "source_url": "https://developer.copper.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Well-structured REST API: leads, people, companies, opportunities, tasks, custom fields, bulk endpoints; Postman collection provided",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developer.copper.com",
+    "confidence": 0.85,
+    "mcp": "none"
+  },
+  "10": {
+    "id": "10",
+    "name": "DealCloud",
+    "category": "CRM and Sales",
+    "hint_url": "https://api.docs.dealcloud.com",
+    "source_url": "https://api.docs.dealcloud.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "Full REST API (schema, data, users, files, events) + Python/C# SDKs; official MCP server in client preview (July 2026)",
+    "mcp_exists": true,
+    "buildability_verdict": "hard",
+    "main_blocker": "enterprise product \u2014 API keys exist per client site, so you need a DealCloud customer instance to build/test against",
+    "evidence_url": "https://api.docs.dealcloud.com",
+    "confidence": 0.7,
+    "mcp": "first_party",
+    "mcp_note": "first-party MCP server in client preview (July 2026), not GA"
+  },
+  "11": {
+    "id": "11",
+    "name": "Zendesk",
+    "category": "Support and Helpdesk",
+    "hint_url": "https://zendesk.com",
+    "source_url": "https://developer.zendesk.com",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key",
+      "basic"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Broad REST APIs (ticketing, help center, voice, chat, Sell) + webhooks and SDKs; free 14-day developer trial account",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developer.zendesk.com",
+    "confidence": 0.85,
+    "mcp": "unresolved"
+  },
+  "12": {
+    "id": "12",
+    "name": "Intercom",
+    "category": "Support and Helpdesk",
+    "hint_url": "https://intercom.com",
+    "source_url": "https://developers.intercom.com",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API for conversations, contacts, tickets + webhooks; free development workspace for building/testing",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developers.intercom.com",
+    "confidence": 0.85,
+    "mcp": "first_party"
+  },
+  "13": {
+    "id": "13",
+    "name": "Freshdesk",
+    "category": "Support and Helpdesk",
+    "hint_url": "https://freshdesk.com",
+    "source_url": "https://developers.freshdesk.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "basic"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API (tickets, contacts, companies) + app SDK and widget APIs; free signup, per-account API key",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developers.freshdesk.com/api",
+    "confidence": 0.75,
+    "mcp": "none"
+  },
+  "14": {
+    "id": "14",
+    "name": "Front",
+    "category": "Support and Helpdesk",
+    "hint_url": "https://front.com",
+    "source_url": "https://front.com",
+    "docs_like": false,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Core REST API at dev.frontapp.com (conversations, messages, contacts, webhooks); API tokens self-serve, OAuth for partner apps",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://dev.frontapp.com",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "15": {
+    "id": "15",
+    "name": "Pylon",
+    "category": "Support and Helpdesk",
+    "hint_url": "https://usepylon.com",
+    "source_url": "https://docs.usepylon.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "REST API + webhooks + custom apps; docs list a first-party 'Pylon MCP'; product itself is demo/sales-led B2B",
+    "mcp_exists": true,
+    "buildability_verdict": "medium",
+    "main_blocker": "getting a workspace to test against is sales-led (book-a-demo), even though the API itself is documented",
+    "evidence_url": "https://docs.usepylon.com",
+    "confidence": 0.7,
+    "mcp": "first_party"
+  },
+  "16": {
+    "id": "16",
+    "name": "LiveAgent",
+    "category": "Support and Helpdesk",
+    "hint_url": "https://liveagent.com",
+    "source_url": "https://liveagent.com",
+    "docs_like": false,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API v3 (tickets, chats, calls, customers); API key from admin panel; free trial available",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://support.liveagent.com/docs/api/v3/",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "17": {
+    "id": "17",
+    "name": "Plain",
+    "category": "Support and Helpdesk",
+    "hint_url": "https://plain.com",
+    "source_url": "https://docs.plain.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "GraphQL API with published schema, typed TS SDK, webhooks, and a first-party MCP server; 'no limitations vs the UI'",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "GraphQL-only surface (no REST) is a minor adaptation cost for a REST-oriented connector framework",
+    "evidence_url": "https://docs.plain.com",
+    "confidence": 0.9,
+    "mcp": "first_party"
+  },
+  "18": {
+    "id": "18",
+    "name": "Help Scout",
+    "category": "Support and Helpdesk",
+    "hint_url": "https://helpscout.com",
+    "source_url": "https://helpscout.com",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Mailbox API 2.0 (REST) for conversations, customers, mailboxes; OAuth2 app credentials created in-account; free trial",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developer.helpscout.com",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "19": {
+    "id": "19",
+    "name": "Gorgias",
+    "category": "Support and Helpdesk",
+    "hint_url": "https://gorgias.com",
+    "source_url": "https://developers.gorgias.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "basic",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API with OpenAPI spec and llms.txt index; private apps need no approval, public apps go through developer portal review",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "public App Store listing requires review (private integrations don't)",
+    "evidence_url": "https://developers.gorgias.com",
+    "confidence": 0.8,
+    "mcp": "none"
+  },
+  "20": {
+    "id": "20",
+    "name": "Gladly",
+    "category": "Support and Helpdesk",
+    "hint_url": "https://gladly.com",
+    "source_url": "https://developer.gladly.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "basic"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "REST API, webhooks, App Platform, Chat SDKs; docs are public but credentials come from a Gladly customer account (enterprise, sales-led)",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "no self-serve trial \u2014 need a Gladly customer/sandbox org to obtain API tokens",
+    "evidence_url": "https://developer.gladly.com",
+    "confidence": 0.65,
+    "mcp": "none"
+  },
+  "21": {
+    "id": "21",
+    "name": "Slack",
+    "category": "Communications and Messaging",
+    "hint_url": "https://slack.com",
+    "source_url": "https://slack.com/api",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Web API + Events API, Block Kit, Bolt SDKs (JS/Python/Java), CLI; free dev program and workspace",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "Marketplace listing requires review; granular OAuth scopes need care but plain workspace apps are trivial",
+    "evidence_url": "https://docs.slack.dev",
+    "confidence": 0.9,
+    "mcp": "unresolved"
+  },
+  "22": {
+    "id": "22",
+    "name": "Twilio",
+    "category": "Communications and Messaging",
+    "hint_url": "https://twilio.com",
+    "source_url": "https://twilio.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "basic"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Very large REST API family (SMS, Voice, Verify, Conversations, Video) with SDKs in every major language; free trial credits",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "US SMS traffic needs A2P 10DLC/toll-free registration before production sending",
+    "evidence_url": "https://www.twilio.com/docs",
+    "confidence": 0.8,
+    "mcp": "unresolved"
+  },
+  "23": {
+    "id": "23",
+    "name": "Zoho Cliq",
+    "category": "Communications and Messaging",
+    "hint_url": "https://zoho.com/cliq",
+    "source_url": "https://zoho.com/cliq",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API (channels, messages, bots) via Zoho OAuth; part of the Zoho developer console ecosystem",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "Zoho OAuth + multi-datacenter endpoints; smaller API surface than Slack-class products",
+    "evidence_url": "https://www.zoho.com/cliq/help/restapi/",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "24": {
+    "id": "24",
+    "name": "Lark",
+    "category": "Communications and Messaging",
+    "hint_url": "https://open.larksuite.com",
+    "source_url": "https://open.larksuite.com",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Lark Open Platform: broad REST APIs (messaging, docs, calendar) with app/tenant access tokens; JS-heavy docs page didn't render server-side",
+    "mcp_exists": true,
+    "buildability_verdict": "medium",
+    "main_blocker": "app installation/approval flow inside tenant orgs, and Lark (intl) vs Feishu (CN) platform split",
+    "evidence_url": "https://open.larksuite.com/document",
+    "confidence": 0.5,
+    "mcp": "unresolved"
+  },
+  "25": {
+    "id": "25",
+    "name": "Pumble",
+    "category": "Communications and Messaging",
+    "hint_url": "https://pumble.com",
+    "source_url": "https://pumble.com",
+    "docs_like": false,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Pumble apps/addon API and webhooks; much narrower surface than Slack; free tier available",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "limited public API surface and small integration ecosystem",
+    "evidence_url": "https://pumble.com/help/integrations/add-pumble-apps/api-keys/",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "26": {
+    "id": "26",
+    "name": "Discord",
+    "category": "Communications and Messaging",
+    "hint_url": "https://discord.com",
+    "source_url": "https://docs.discord.com",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API + Gateway (websocket) for bots, slash commands, webhooks; self-serve developer portal for bot tokens",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "privileged intents (message content, members) require verification once a bot passes 100 servers",
+    "evidence_url": "https://docs.discord.com",
+    "confidence": 0.85,
+    "mcp": "first_party"
+  },
+  "27": {
+    "id": "27",
+    "name": "Telegram",
+    "category": "Communications and Messaging",
+    "hint_url": "https://core.telegram.org",
+    "source_url": "https://core.telegram.org",
+    "docs_like": false,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Bot API (simple HTTPS, token from BotFather), full Telegram API/TDLib for custom clients, Payments and Gateway APIs \u2014 all free",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://core.telegram.org/bots/api",
+    "confidence": 0.85,
+    "verified_by_agent": true,
+    "mcp": "community"
+  },
+  "28": {
+    "id": "28",
+    "name": "WhatsApp Business",
+    "category": "Communications and Messaging",
+    "hint_url": "https://developers.facebook.com/docs/whatsapp",
+    "source_url": "https://developers.facebook.com/docs/whatsapp",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "partial",
+    "api_surface": "WhatsApp Cloud API on the Meta Graph API; test numbers are self-serve but production needs Meta Business verification, phone registration, and template approval",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "dev access is self-serve (free Meta app, test number, access tokens) but production requires Meta business verification + message-template review",
+    "evidence_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started",
+    "confidence": 0.85,
+    "verified_by_human": true,
+    "verification_note": "dev self-serve, production gated \u2014 recoded 'partial' to match Google Ads; enum extended during verification (was self_serve/gated/unknown)",
+    "mcp": "none"
+  },
+  "29": {
+    "id": "29",
+    "name": "Aircall",
+    "category": "Communications and Messaging",
+    "hint_url": "https://aircall.io",
+    "source_url": "https://developers.aircall.io",
+    "docs_like": true,
+    "auth_methods": [
+      "basic",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API (calls, users, contacts), webhooks, Everywhere SDK, OAuth for marketplace apps; trial account gets API access",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "needs a paid/trial Aircall account with phone numbers to test real call flows",
+    "evidence_url": "https://developers.aircall.io",
+    "confidence": 0.65,
+    "mcp": "none"
+  },
+  "30": {
+    "id": "30",
+    "name": "Vonage",
+    "category": "Communications and Messaging",
+    "hint_url": "https://developer.vonage.com",
+    "source_url": "https://developer.vonage.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "jwt"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Voice, Video, Messaging, Verify, and Network APIs with server SDKs; free credits on signup; extensive code snippets",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developer.vonage.com",
+    "confidence": 0.85,
+    "mcp": "none"
+  },
+  "31": {
+    "id": "31",
+    "name": "Google Ads",
+    "category": "Marketing Ads Email and Social",
+    "hint_url": "https://developers.google.com/google-ads",
+    "source_url": "https://developers.google.com/google-ads",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "partial",
+    "api_surface": "Google Ads API (gRPC/REST) + Ads Scripts; OAuth2 + developer token with three access tiers (Explorer auto-granted / Basic / Standard)",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "Explorer Access (launched Feb 2026) is auto-granted with no formal review and allows production calls up to 2,880 operations/day; Basic (~2 day review) and Standard (~10 day review) access remain gated. API is free at all levels",
+    "evidence_url": "https://developers.google.com/google-ads/api/docs/api-policy/access-levels",
+    "confidence": 0.9,
+    "verified_by_second_agent": true,
+    "mcp": "none"
+  },
+  "32": {
+    "id": "32",
+    "name": "Meta Ads",
+    "category": "Marketing Ads Email and Social",
+    "hint_url": "https://developers.facebook.com/docs/marketing-apis",
+    "source_url": "https://developers.facebook.com/docs/marketing-apis",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "Marketing API on the Meta Graph API (campaigns, ad sets, insights); dev access is self-serve but Advanced Access needs app review + business verification",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "Meta app review / business verification for advanced access and ads_management permissions",
+    "evidence_url": "https://developers.facebook.com/docs/marketing-apis",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "33": {
+    "id": "33",
+    "name": "LinkedIn Ads",
+    "category": "Marketing Ads Email and Social",
+    "hint_url": "https://learn.microsoft.com/linkedin/marketing",
+    "source_url": "https://learn.microsoft.com/linkedin/marketing",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "Marketing API program: advertising, reporting, lead sync, community management; docs are public but access requires applying to the partner program per use case ('Getting API Access' + per-API 'Integration Requirements')",
+    "mcp_exists": false,
+    "buildability_verdict": "hard",
+    "main_blocker": "LinkedIn Marketing API Program application/approval \u2014 no self-serve production credentials",
+    "evidence_url": "https://learn.microsoft.com/en-us/linkedin/marketing/quick-start",
+    "confidence": 0.9,
+    "verified_by_agent": true,
+    "mcp": "none"
+  },
+  "34": {
+    "id": "34",
+    "name": "GoHighLevel",
+    "category": "Marketing Ads Email and Social",
+    "hint_url": "https://highlevel.stoplight.io",
+    "source_url": "https://highlevel.stoplight.io",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "API 2.0 (REST, Stoplight-hosted docs) for contacts, conversations, calendars, funnels; agency accounts create apps in the GHL marketplace",
+    "mcp_exists": true,
+    "buildability_verdict": "medium",
+    "main_blocker": "docs page is JS-rendered (unfetchable here); marketplace app approval needed for public distribution",
+    "evidence_url": "https://highlevel.stoplight.io/docs/integrations",
+    "confidence": 0.5,
+    "mcp": "unresolved"
+  },
+  "35": {
+    "id": "35",
+    "name": "Mailchimp",
+    "category": "Marketing Ads Email and Social",
+    "hint_url": "https://mailchimp.com/developer",
+    "source_url": "https://mailchimp.com/developer",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Marketing API + Transactional (Mandrill) REST APIs with quick starts and SDKs; free account gets an API key immediately",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://mailchimp.com/developer",
+    "confidence": 0.85,
+    "mcp": "none"
+  },
+  "36": {
+    "id": "36",
+    "name": "Klaviyo",
+    "category": "Marketing Ads Email and Social",
+    "hint_url": "https://developers.klaviyo.com",
+    "source_url": "https://developers.klaviyo.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Versioned REST API with SDKs (Python/PHP/Ruby/Node), free test accounts, Postman collection, sample data generators",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developers.klaviyo.com",
+    "confidence": 0.85,
+    "mcp": "first_party"
+  },
+  "37": {
+    "id": "37",
+    "name": "systeme.io",
+    "category": "Marketing Ads Email and Social",
+    "hint_url": "https://systeme.io",
+    "source_url": "https://developer.systeme.io",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Public REST API with OpenAPI spec and llms.txt: contacts, funnels, campaigns, payments, communities \u2014 full CRUD",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developer.systeme.io",
+    "confidence": 0.85,
+    "mcp": "none"
+  },
+  "38": {
+    "id": "38",
+    "name": "Pinterest",
+    "category": "Marketing Ads Email and Social",
+    "hint_url": "https://developers.pinterest.com",
+    "source_url": "https://developers.pinterest.com",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "Unified REST API v5: content (pins/boards), ads, catalogs, conversions, analytics; app creation is self-serve but standard access requires review",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "trial access is limited; standard access application needed for production scopes",
+    "evidence_url": "https://developers.pinterest.com",
+    "confidence": 0.75,
+    "mcp": "none"
+  },
+  "39": {
+    "id": "39",
+    "name": "Threads",
+    "category": "Marketing Ads Email and Social",
+    "hint_url": "https://developers.facebook.com/docs/threads",
+    "source_url": "https://developers.facebook.com/docs/threads",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "Threads API on the Meta Graph platform: publish posts/replies, read insights; narrow surface, subject to Meta app review",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "Meta app review for publishing permissions; limited API surface",
+    "evidence_url": "https://developers.facebook.com/docs/threads",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "40": {
+    "id": "40",
+    "name": "SendGrid",
+    "category": "Marketing Ads Email and Social",
+    "hint_url": "https://sendgrid.com",
+    "source_url": "https://sendgrid.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST v3 API (mail send, marketing campaigns, contacts, stats) + SMTP; API keys self-serve on free tier",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "sender identity/domain verification before sending real mail",
+    "evidence_url": "https://www.twilio.com/docs/sendgrid",
+    "confidence": 0.65,
+    "mcp": "none"
+  },
+  "41": {
+    "id": "41",
+    "name": "Shopify",
+    "category": "Ecommerce",
+    "hint_url": "https://shopify.dev",
+    "source_url": "https://shopify.dev/api",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "GraphQL Admin API (primary), Storefront API, webhooks, CLI, Functions; free dev stores; REST Admin API is legacy; docs list first-party MCP tools",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "public App Store apps require review; GraphQL-first surface needs adaptation if your framework is REST-oriented",
+    "evidence_url": "https://shopify.dev/docs/api/usage/authentication",
+    "confidence": 0.95,
+    "verified_by_agent": true,
+    "mcp": "first_party"
+  },
+  "42": {
+    "id": "42",
+    "name": "WooCommerce",
+    "category": "Ecommerce",
+    "hint_url": "https://woocommerce.com/document/woocommerce-rest-api",
+    "source_url": "https://woocommerce.com/document/woocommerce-rest-api",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "basic"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API v3 (products, orders, customers) with consumer key/secret generated in wp-admin; open source, keys per store",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "every user must have their own WordPress+WooCommerce instance; no central cloud API",
+    "evidence_url": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+    "confidence": 0.85,
+    "mcp": "none"
+  },
+  "43": {
+    "id": "43",
+    "name": "BigCommerce",
+    "category": "Ecommerce",
+    "hint_url": "https://developer.bigcommerce.com",
+    "source_url": "https://developer.bigcommerce.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST + GraphQL (Admin, Storefront, B2B), webhooks, free sandboxes, llms.txt for AI agents",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developer.bigcommerce.com",
+    "confidence": 0.9,
+    "mcp": "none"
+  },
+  "44": {
+    "id": "44",
+    "name": "Salesforce Commerce Cloud",
+    "category": "Ecommerce",
+    "hint_url": "https://developer.salesforce.com/docs/commerce",
+    "source_url": "https://developer.salesforce.com/docs/commerce",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "B2C Commerce SCAPI/OCAPI + Account Manager auth; enterprise platform \u2014 sandboxes come through customer realms or the partner program",
+    "mcp_exists": false,
+    "buildability_verdict": "hard",
+    "main_blocker": "no self-serve access \u2014 requires an SFCC customer realm or partner sandbox to obtain credentials",
+    "evidence_url": "https://developer.salesforce.com/docs/commerce",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "45": {
+    "id": "45",
+    "name": "Magento",
+    "category": "Ecommerce",
+    "hint_url": "https://developer.adobe.com/commerce",
+    "source_url": "https://developer.adobe.com/commerce",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2",
+      "api_key",
+      "jwt"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST + GraphQL APIs on Adobe Commerce / Magento Open Source; open-source edition is fully self-hostable with admin-token auth",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "per-instance APIs (self-hosted) and Adobe Commerce cloud licensing for the commercial edition",
+    "evidence_url": "https://developer.adobe.com/commerce/webapi/",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "46": {
+    "id": "46",
+    "name": "Squarespace",
+    "category": "Ecommerce",
+    "hint_url": "https://developers.squarespace.com",
+    "source_url": "https://developers.squarespace.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Commerce APIs (orders, products, inventory, transactions) with webhooks and signed payloads; Reseller APIs coming; API keys from a Commerce-plan site",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "Commerce APIs require a paid Commerce-plan site; surface is commerce-focused, not full site management",
+    "evidence_url": "https://developers.squarespace.com",
+    "confidence": 0.8,
+    "mcp": "none"
+  },
+  "47": {
+    "id": "47",
+    "name": "Ecwid",
+    "category": "Ecommerce",
+    "hint_url": "https://api-docs.ecwid.com",
+    "source_url": "https://api-docs.ecwid.com",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API + storefront JS API + webhooks; private apps self-serve, public apps reviewed; active API support Slack",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://api-docs.ecwid.com",
+    "confidence": 0.85,
+    "mcp": "none"
+  },
+  "48": {
+    "id": "48",
+    "name": "Gumroad",
+    "category": "Ecommerce",
+    "hint_url": "https://gumroad.com/api",
+    "source_url": "https://gumroad.com/api",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Small REST API (products, sales, subscribers, licenses) with self-serve access tokens; API sees little active development",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "narrow, largely static API surface; docs page is JS-rendered (unfetchable here)",
+    "evidence_url": "https://gumroad.com/api",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "49": {
+    "id": "49",
+    "name": "Amazon Selling Partner",
+    "category": "Ecommerce",
+    "hint_url": "https://developer-docs.amazon.com/sp-api",
+    "source_url": "https://developer-docs.amazon.com/sp-api",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "Broad REST SP-API (orders, listings, FBA, reports, vendor) with SDKs, sandbox, OpenAPI models; LWA OAuth",
+    "mcp_exists": false,
+    "buildability_verdict": "hard",
+    "main_blocker": "SP-API developer registration: identity verification + role approval via Solution Provider Portal before production access",
+    "evidence_url": "https://developer-docs.amazon.com/sp-api/docs/sp-api-registration-overview",
+    "confidence": 0.9,
+    "verified_by_agent": true,
+    "mcp": "none"
+  },
+  "50": {
+    "id": "50",
+    "name": "fanbasis",
+    "category": "Ecommerce",
+    "hint_url": "https://fanbasis.com",
+    "source_url": "https://fanbasis.com",
+    "docs_like": false,
+    "auth_methods": [
+      "none_public"
+    ],
+    "self_serve_or_gated": "unknown",
+    "api_surface": "Rebranded to Commas on 2026-07-14 (fanbasis.com redirects to commas.com); no public developer API or docs found",
+    "mcp_exists": false,
+    "buildability_verdict": "blocked",
+    "main_blocker": "no public API found \u2014 integration would require a partnership conversation",
+    "evidence_url": "https://commas.com/fanbasis-is-now-commas",
+    "confidence": 0.85,
+    "verified_by_human": true,
+    "mcp": "none"
+  },
+  "51": {
+    "id": "51",
+    "name": "DataForSEO",
+    "category": "Data SEO and Scraping",
+    "hint_url": "https://docs.dataforseo.com",
+    "source_url": "https://docs.dataforseo.com",
+    "docs_like": true,
+    "auth_methods": [
+      "basic"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Very large REST API v3: SERP (Google/Bing/YouTube/Baidu), keywords, backlinks, on-page, AI-optimization endpoints; task-based + live modes; pay-as-you-go",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://docs.dataforseo.com",
+    "confidence": 0.9,
+    "mcp": "first_party"
+  },
+  "52": {
+    "id": "52",
+    "name": "SE Ranking",
+    "category": "Data SEO and Scraping",
+    "hint_url": "https://seranking.com/api",
+    "source_url": "https://seranking.com/api",
+    "docs_like": false,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API for rankings, backlinks, keyword research; API access is tied to higher-tier (Business+) subscriptions",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "API access requires a paid Business-tier subscription; docs page unfetchable (likely bot protection)",
+    "evidence_url": "https://seranking.com/api.html",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "53": {
+    "id": "53",
+    "name": "Ahrefs",
+    "category": "Data SEO and Scraping",
+    "hint_url": "https://ahrefs.com/api",
+    "source_url": "https://ahrefs.com/api",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "REST API v3 with OpenAPI spec (keywords, backlinks, rank tracking, brand visibility) + official MCP for Claude/ChatGPT; free test queries exist but full API needs Enterprise",
+    "mcp_exists": true,
+    "buildability_verdict": "medium",
+    "main_blocker": "full API access is Enterprise-plan only (free test queries available without Enterprise) \u2014 expensive gate for a general integration",
+    "evidence_url": "https://ahrefs.com/api",
+    "confidence": 0.9,
+    "verified_by_agent": true,
+    "mcp": "first_party"
+  },
+  "54": {
+    "id": "54",
+    "name": "MrScraper",
+    "category": "Data SEO and Scraping",
+    "hint_url": "https://docs.mrscraper.com",
+    "source_url": "https://docs.mrscraper.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Scraper API with AI agents (general/listing/map), playground, CLI, webhooks, and a first-party MCP server; token-based auth",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://docs.mrscraper.com",
+    "confidence": 0.85,
+    "mcp": "first_party"
+  },
+  "55": {
+    "id": "55",
+    "name": "Apify",
+    "category": "Data SEO and Scraping",
+    "hint_url": "https://docs.apify.com",
+    "source_url": "https://docs.apify.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Platform REST API + official clients (JS/Python/Go/PHP/Java/.NET/Rust), Actor ecosystem, storage, schedules; free tier; official Apify MCP server",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://docs.apify.com",
+    "confidence": 0.95,
+    "mcp": "first_party"
+  },
+  "56": {
+    "id": "56",
+    "name": "Firecrawl",
+    "category": "Data SEO and Scraping",
+    "hint_url": "https://firecrawl.dev",
+    "source_url": "https://firecrawl.dev",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Search/scrape/map/crawl/interact REST API with Python & Node SDKs; open source; free tier with self-serve keys",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://docs.firecrawl.dev",
+    "confidence": 0.9,
+    "mcp": "first_party"
+  },
+  "57": {
+    "id": "57",
+    "name": "Bright Data",
+    "category": "Data SEO and Scraping",
+    "hint_url": "https://brightdata.com",
+    "source_url": "https://brightdata.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Unlocker/SERP/Browser/Scraper APIs, datasets, proxies; free tiers on several products; site promotes a free 'Bright Data MCP'",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "KYC checks apply to some proxy products; per-product pricing complexity",
+    "evidence_url": "https://docs.brightdata.com",
+    "confidence": 0.75,
+    "mcp": "first_party"
+  },
+  "58": {
+    "id": "58",
+    "name": "Sherlock",
+    "category": "Data SEO and Scraping",
+    "hint_url": "https://github.com/sherlock-project/sherlock",
+    "source_url": "https://github.com/sherlock-project/sherlock",
+    "docs_like": false,
+    "auth_methods": [
+      "none_public"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "pip-installable open-source Python CLI for username OSINT across social networks \u2014 no hosted API; integration means wrapping/self-hosting the CLI",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "no hosted API \u2014 requires running the CLI yourself; results depend on scraping sites that may block",
+    "evidence_url": "https://github.com/sherlock-project/sherlock",
+    "confidence": 0.9,
+    "verified_by_second_agent": true,
+    "mcp": "none"
+  },
+  "59": {
+    "id": "59",
+    "name": "Waterfall.io",
+    "category": "Data SEO and Scraping",
+    "hint_url": "https://waterfall.io",
+    "source_url": "https://docs.waterfall.io",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API (x-api-key): prospecting, contact/company enrichment, email verification, webhooks with JWKS verification; OpenAPI spec published",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "credit-based pricing for enrichment data",
+    "evidence_url": "https://docs.waterfall.io",
+    "confidence": 0.8,
+    "mcp": "none"
+  },
+  "60": {
+    "id": "60",
+    "name": "Clay",
+    "category": "Data SEO and Scraping",
+    "hint_url": "https://clay.com",
+    "source_url": "https://clay.com",
+    "docs_like": false,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "Historically webhook/table-based integration; site now advertises an agent CLI/API and a first-party 'Clay MCP', but access rides on paid workspaces",
+    "mcp_exists": true,
+    "buildability_verdict": "medium",
+    "main_blocker": "API access is tied to paid Clay workspaces; public standalone API surface is limited",
+    "evidence_url": "https://www.clay.com/learn/clay-api",
+    "confidence": 0.5,
+    "mcp": "first_party"
+  },
+  "61": {
+    "id": "61",
+    "name": "GitHub",
+    "category": "Developer Infra and Data platforms",
+    "hint_url": "https://docs.github.com/rest",
+    "source_url": "https://docs.github.com/rest",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key",
+      "jwt"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST + GraphQL APIs with OpenAPI description, fine-grained PATs, GitHub Apps, webhooks; versioned and exhaustively documented",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://github.com/github/github-mcp-server",
+    "confidence": 0.95,
+    "verified_by_agent": true,
+    "mcp": "first_party"
+  },
+  "62": {
+    "id": "62",
+    "name": "Vercel",
+    "category": "Developer Infra and Data platforms",
+    "hint_url": "https://vercel.com/docs/rest-api",
+    "source_url": "https://vercel.com/docs/rest-api",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API + official SDK covering deployments, projects, domains, env vars, logs; docs list a first-party Vercel MCP",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://vercel.com/docs/rest-api",
+    "confidence": 0.9,
+    "mcp": "first_party"
+  },
+  "63": {
+    "id": "63",
+    "name": "Netlify",
+    "category": "Developer Infra and Data platforms",
+    "hint_url": "https://docs.netlify.com/api",
+    "source_url": "https://docs.netlify.com/api",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Netlify REST API (sites, deploys, env vars, forms) with Go/JS clients and OpenAPI spec; PATs self-serve",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://docs.netlify.com/api/get-started/",
+    "confidence": 0.9,
+    "mcp": "first_party"
+  },
+  "64": {
+    "id": "64",
+    "name": "Cloudflare",
+    "category": "Developer Infra and Data platforms",
+    "hint_url": "https://developers.cloudflare.com/api",
+    "source_url": "https://developers.cloudflare.com/api",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Very large REST API v4 (accounts, zones, DNS, Workers, R2, security) with scoped API tokens; free tier",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developers.cloudflare.com/api",
+    "confidence": 0.95,
+    "mcp": "first_party"
+  },
+  "65": {
+    "id": "65",
+    "name": "Supabase",
+    "category": "Developer Infra and Data platforms",
+    "hint_url": "https://supabase.com/docs",
+    "source_url": "https://supabase.com/docs",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2",
+      "jwt"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Per-project auto-generated REST (PostgREST) + Auth/Storage/Realtime APIs, plus a platform Management API with PATs; free tier",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "data APIs are per-project (each user brings their own project URL + keys)",
+    "evidence_url": "https://supabase.com/docs",
+    "confidence": 0.9,
+    "mcp": "first_party"
+  },
+  "66": {
+    "id": "66",
+    "name": "Neo4j",
+    "category": "Developer Infra and Data platforms",
+    "hint_url": "https://neo4j.com/docs/api",
+    "source_url": "https://neo4j.com/api",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2",
+      "basic"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Aura management API (OAuth client credentials) + per-database Query API/Bolt drivers; free Aura tier; fetched page was an image, not docs",
+    "mcp_exists": true,
+    "buildability_verdict": "medium",
+    "main_blocker": "database-centric access model (drivers/Cypher) rather than a typical SaaS REST surface",
+    "evidence_url": "https://neo4j.com/docs/aura/platform/api/specification/",
+    "confidence": 0.5,
+    "mcp": "unresolved"
+  },
+  "67": {
+    "id": "67",
+    "name": "Snowflake",
+    "category": "Developer Infra and Data platforms",
+    "hint_url": "https://docs.snowflake.com",
+    "source_url": "https://docs.snowflake.com",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2",
+      "jwt",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "SQL API (REST), REST management APIs, drivers/Snowpark; key-pair JWT, OAuth, and PAT auth; free trial accounts (page is a real docs index despite heuristic miss)",
+    "mcp_exists": true,
+    "buildability_verdict": "medium",
+    "main_blocker": "account-specific URLs, warehouse/role setup, and auth complexity make a generic connector non-trivial",
+    "evidence_url": "https://docs.snowflake.com/en/developer-guide/sql-api/index",
+    "confidence": 0.7,
+    "mcp": "unresolved"
+  },
+  "68": {
+    "id": "68",
+    "name": "MongoDB Atlas",
+    "category": "Developer Infra and Data platforms",
+    "hint_url": "https://mongodb.com/docs/atlas/api",
+    "source_url": "https://mongodb.com/docs/atlas/api",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Atlas Administration API (service accounts / API keys) for clusters, users, backups; data access goes through drivers (the old Data API is deprecated); free tier",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "document CRUD requires driver connections, not REST \u2014 admin operations are the natural API integration",
+    "evidence_url": "https://www.mongodb.com/docs/atlas/reference/api-resources-spec/",
+    "confidence": 0.8,
+    "mcp": "first_party"
+  },
+  "69": {
+    "id": "69",
+    "name": "Datadog",
+    "category": "Developer Infra and Data platforms",
+    "hint_url": "https://docs.datadoghq.com/api",
+    "source_url": "https://docs.datadoghq.com/api",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Comprehensive REST API (metrics, logs, monitors, dashboards, incidents) with API + application keys; official SDKs; free trial",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "multi-site endpoints (US/EU/gov) need a site parameter",
+    "evidence_url": "https://docs.datadoghq.com/api/latest/",
+    "confidence": 0.9,
+    "mcp": "first_party"
+  },
+  "70": {
+    "id": "70",
+    "name": "Sentry",
+    "category": "Developer Infra and Data platforms",
+    "hint_url": "https://docs.sentry.io/api",
+    "source_url": "https://docs.sentry.io/api",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Web API v0 (orgs, projects, issues, releases, alerts) with auth tokens and an integration platform; region-specific domains; free tier",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://docs.sentry.io/api/",
+    "confidence": 0.9,
+    "mcp": "first_party"
+  },
+  "71": {
+    "id": "71",
+    "name": "Notion",
+    "category": "Productivity and Project Management",
+    "hint_url": "https://developers.notion.com",
+    "source_url": "https://developers.notion.com",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API (pages, databases, users, comments, webhooks) with internal tokens or public OAuth connections; versioned; first-party Notion MCP in docs",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developers.notion.com/reference/intro",
+    "confidence": 0.95,
+    "verified_by_agent": true,
+    "mcp": "first_party"
+  },
+  "72": {
+    "id": "72",
+    "name": "Airtable",
+    "category": "Productivity and Project Management",
+    "hint_url": "https://airtable.com/developers",
+    "source_url": "https://airtable.com/developers",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Web API (REST) with PATs and OAuth, scripting/extensions, CLI, and a first-party MCP server with agent skills (page is real docs despite heuristic miss)",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://airtable.com/developers",
+    "confidence": 0.85,
+    "mcp": "first_party"
+  },
+  "73": {
+    "id": "73",
+    "name": "Linear",
+    "category": "Productivity and Project Management",
+    "hint_url": "https://developers.linear.app",
+    "source_url": "https://developers.linear.app",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "GraphQL API + typed TS SDK, webhooks, OAuth, and dedicated agent-integration guidelines (AIG)",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "GraphQL-only surface if your connector framework is REST-oriented",
+    "evidence_url": "https://developers.linear.app",
+    "confidence": 0.9,
+    "mcp": "first_party"
+  },
+  "74": {
+    "id": "74",
+    "name": "Jira",
+    "category": "Productivity and Project Management",
+    "hint_url": "https://developer.atlassian.com",
+    "source_url": "https://developer.atlassian.com",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2",
+      "api_key",
+      "basic",
+      "jwt"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Jira Cloud REST API v3 with API tokens or OAuth 2.0 (3LO), webhooks, Forge/Connect app platforms; free cloud sites for testing",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "Marketplace apps require review; granular OAuth scopes migration",
+    "evidence_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/#authentication",
+    "confidence": 0.9,
+    "verified_by_human": true,
+    "mcp": "unresolved"
+  },
+  "75": {
+    "id": "75",
+    "name": "Asana",
+    "category": "Productivity and Project Management",
+    "hint_url": "https://developers.asana.com",
+    "source_url": "https://developers.asana.com",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API with OpenAPI + llms.txt, PATs and OAuth, webhooks, rule actions, app components",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developers.asana.com",
+    "confidence": 0.9,
+    "mcp": "unresolved"
+  },
+  "76": {
+    "id": "76",
+    "name": "Monday.com",
+    "category": "Productivity and Project Management",
+    "hint_url": "https://developer.monday.com",
+    "source_url": "https://developer.monday.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "GraphQL Platform API, webhooks, app framework, and a hosted first-party MCP with per-agent identities",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "GraphQL-only surface; complexity-point rate limiting",
+    "evidence_url": "https://developer.monday.com",
+    "confidence": 0.9,
+    "mcp": "first_party"
+  },
+  "77": {
+    "id": "77",
+    "name": "ClickUp",
+    "category": "Productivity and Project Management",
+    "hint_url": "https://clickup.com/api",
+    "source_url": "https://clickup.com/api",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Public REST API with OpenAPI spec + llms.txt, webhooks, OAuth, and a first-party MCP server",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developer.clickup.com",
+    "confidence": 0.9,
+    "mcp": "first_party"
+  },
+  "78": {
+    "id": "78",
+    "name": "Coda",
+    "category": "Productivity and Project Management",
+    "hint_url": "https://coda.io/developers",
+    "source_url": "https://coda.io/developers",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API v1 (docs, pages, tables, rows, formulas, permissions, analytics) with OpenAPI spec; live docs are titled 'Superhuman Docs API (v1)' with contact care@superhuman.com and Superhuman Developer Terms",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "rebrand already live in docs (Coda \u2192 Superhuman Docs API) \u2014 expect naming/domain churn and possible endpoint migration",
+    "evidence_url": "https://coda.io/developers/apis/v1",
+    "confidence": 0.95,
+    "verified_by_agent": true,
+    "mcp": "none"
+  },
+  "79": {
+    "id": "79",
+    "name": "Smartsheet",
+    "category": "Productivity and Project Management",
+    "hint_url": "https://smartsheet.com/developers",
+    "source_url": "https://smartsheet.com/developers",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API with C#/Java/Node/Python SDKs, sample repos, developer registration, and a first-party Smartsheet MCP server",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developers.smartsheet.com",
+    "confidence": 0.9,
+    "mcp": "first_party"
+  },
+  "80": {
+    "id": "80",
+    "name": "Harvest",
+    "category": "Productivity and Project Management",
+    "hint_url": "https://help.getharvest.com/api-v2",
+    "source_url": "https://help.getharvest.com/api-v2",
+    "docs_like": false,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API v2 (time entries, invoices, projects, clients, reports) with PATs and OAuth2, Postman collection (page is real API docs despite heuristic miss)",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://help.getharvest.com/api-v2",
+    "confidence": 0.85,
+    "mcp": "none"
+  },
+  "81": {
+    "id": "81",
+    "name": "Stripe",
+    "category": "Finance and Fintech",
+    "hint_url": "https://stripe.com/docs/api",
+    "source_url": "https://stripe.com/docs/api",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Exhaustive REST API (payments, billing, connect, issuing, treasury, agentic commerce) with test mode, SDKs, and versioning",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://docs.stripe.com/api/authentication",
+    "confidence": 0.95,
+    "verified_by_agent": true,
+    "mcp": "first_party"
+  },
+  "82": {
+    "id": "82",
+    "name": "Plaid",
+    "category": "Finance and Fintech",
+    "hint_url": "https://plaid.com/docs",
+    "source_url": "https://plaid.com/docs",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "REST API for bank data (auth, transactions, identity, transfer, income) with Link client component and a first-party Plaid MCP Server; sandbox is self-serve",
+    "mcp_exists": true,
+    "buildability_verdict": "medium",
+    "main_blocker": "production access requires Plaid approval and compliance review \u2014 sandbox keys are instant, live bank data is not",
+    "evidence_url": "https://plaid.com/docs/launch-checklist/",
+    "confidence": 0.95,
+    "verified_by_agent": true,
+    "mcp": "first_party"
+  },
+  "83": {
+    "id": "83",
+    "name": "Binance",
+    "category": "Finance and Fintech",
+    "hint_url": "https://binance-docs.github.io",
+    "source_url": "https://binance-docs.github.io",
+    "docs_like": false,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST + WebSocket APIs (spot, futures, wallet); request signing via HMAC-SHA256, RSA or Ed25519 keys, self-serve generation on a KYC-verified account",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "KYC-verified account required; regional restrictions (Binance.US vs global) and request-signing complexity",
+    "evidence_url": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api",
+    "confidence": 0.9,
+    "verified_by_second_agent": true,
+    "mcp": "none"
+  },
+  "84": {
+    "id": "84",
+    "name": "Paygent Connect",
+    "category": "Finance and Fintech",
+    "hint_url": "https://paygent.com",
+    "source_url": "https://paygent.com",
+    "docs_like": false,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "Japanese payment gateway (NTT Data group); integration specs are provided to contracted merchants, no public self-serve developer program",
+    "mcp_exists": false,
+    "buildability_verdict": "hard",
+    "main_blocker": "merchant contract required before any credentials or full documentation",
+    "evidence_url": "https://www.paygent.co.jp",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "85": {
+    "id": "85",
+    "name": "iPayX",
+    "category": "Finance and Fintech",
+    "hint_url": "https://ipayx.ai/docs",
+    "source_url": "https://ipayx.ai/docs",
+    "docs_like": false,
+    "auth_methods": [
+      "none_public"
+    ],
+    "self_serve_or_gated": "unknown",
+    "api_surface": "Site describes a 'FINTRAC-registered FX forensic audit layer'; docs page is JS-rendered and no public API reference was retrievable",
+    "mcp_exists": false,
+    "buildability_verdict": "blocked",
+    "main_blocker": "no verifiable public API documentation found \u2014 obscure product, needs direct vendor contact",
+    "evidence_url": "https://ipayx.ai/docs",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "86": {
+    "id": "86",
+    "name": "QuickBooks",
+    "category": "Finance and Fintech",
+    "hint_url": "https://developer.intuit.com",
+    "source_url": "https://developer.intuit.com",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "QuickBooks Online Accounting API (REST) with OAuth2, free sandbox companies, SDKs; developer portal is JS-rendered (unfetchable here)",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "production access runs through the Intuit App Partner Program with tiered pricing: writes free, reads metered, free Builder tier at 500K reads/month; dev account + sandbox are instant",
+    "evidence_url": "https://developer.intuit.com",
+    "confidence": 0.9,
+    "verified_by_second_agent": true,
+    "mcp": "none"
+  },
+  "87": {
+    "id": "87",
+    "name": "Xero",
+    "category": "Finance and Fintech",
+    "hint_url": "https://developer.xero.com",
+    "source_url": "https://developer.xero.com",
+    "docs_like": true,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Accounting/Payroll REST APIs with OAuth2, SDKs, demo company, and a first-party AI Toolkit including an MCP Server",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "uncertified apps are capped at 25 connections \u2014 App Partner certification needed to scale",
+    "evidence_url": "https://developer.xero.com",
+    "confidence": 0.85,
+    "mcp": "first_party"
+  },
+  "88": {
+    "id": "88",
+    "name": "Brex",
+    "category": "Finance and Fintech",
+    "hint_url": "https://developer.brex.com",
+    "source_url": "https://developer.brex.com",
+    "docs_like": false,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST APIs (accounting, budgets, expenses, payments, team, transactions, travel, webhooks) with OpenAPI specs and a first-party Brex MCP",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "API tokens require being a Brex customer; partner OAuth apps need Brex approval",
+    "evidence_url": "https://developer.brex.com",
+    "confidence": 0.8,
+    "mcp": "first_party"
+  },
+  "89": {
+    "id": "89",
+    "name": "Ramp",
+    "category": "Finance and Fintech",
+    "hint_url": "https://docs.ramp.com",
+    "source_url": "https://docs.ramp.com",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Developer API v1 (REST, OpenAPI spec + llms.txt published) with OAuth2 client-credentials apps created in Ramp settings",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "requires a Ramp customer account to create API clients",
+    "evidence_url": "https://docs.ramp.com/developer-api/v1/overview/introduction",
+    "confidence": 0.7,
+    "mcp": "none"
+  },
+  "90": {
+    "id": "90",
+    "name": "PitchBook",
+    "category": "Finance and Fintech",
+    "hint_url": "https://pitchbook.com",
+    "source_url": "https://pitchbook.com",
+    "docs_like": false,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "Private-market data API available only as an enterprise data-licensing add-on negotiated with sales",
+    "mcp_exists": false,
+    "buildability_verdict": "hard",
+    "main_blocker": "enterprise sales contract and data licensing required for any API access",
+    "evidence_url": "https://pitchbook.com/products/data-feeds-api",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "91": {
+    "id": "91",
+    "name": "NotebookLM",
+    "category": "AI Research and Media",
+    "hint_url": "https://cloud.google.com/gemini",
+    "source_url": "https://cloud.google.com/gemini",
+    "docs_like": false,
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "NotebookLM Enterprise API (released Sept 2025) via Google Cloud/Agentspace: notebook CRUD, sources, audio overviews. No consumer or self-serve path",
+    "mcp_exists": false,
+    "buildability_verdict": "hard",
+    "main_blocker": "no consumer/self-serve path \u2014 Enterprise API only, behind Google Cloud (Agentspace) contracts",
+    "evidence_url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview",
+    "confidence": 0.9,
+    "verified_by_second_agent": true,
+    "mcp": "none"
+  },
+  "92": {
+    "id": "92",
+    "name": "Otter AI",
+    "category": "AI Research and Media",
+    "hint_url": "https://help.otter.ai",
+    "source_url": "https://help.otter.ai",
+    "docs_like": false,
+    "auth_methods": [
+      "none_public"
+    ],
+    "self_serve_or_gated": "gated",
+    "api_surface": "No self-serve public API \u2014 integrations are prebuilt (Zoom, Slack, Zapier); programmatic access is limited to enterprise/partner arrangements",
+    "mcp_exists": false,
+    "buildability_verdict": "hard",
+    "main_blocker": "no public developer program; would rely on unofficial/reverse-engineered endpoints or a partnership",
+    "evidence_url": "https://help.otter.ai",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "93": {
+    "id": "93",
+    "name": "Fathom",
+    "category": "AI Research and Media",
+    "hint_url": "https://fathom.video",
+    "source_url": "https://fathom.video",
+    "docs_like": false,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Site navigation lists 'Public API & MCP' and a Developer Hub: REST API for meetings/transcripts/summaries plus ChatGPT/Claude integrations",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "API is relatively new; surface is read-oriented (recordings, transcripts, summaries)",
+    "evidence_url": "https://developers.fathom.ai",
+    "confidence": 0.6,
+    "mcp": "first_party"
+  },
+  "94": {
+    "id": "94",
+    "name": "Consensus",
+    "category": "AI Research and Media",
+    "hint_url": "https://consensus.app",
+    "source_url": "https://docs.consensus.app",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "unknown",
+    "api_surface": "Consensus API (api.consensus.app): paper search endpoints with rich filters, OpenAPI + llms.txt, and an MCP section in docs",
+    "mcp_exists": true,
+    "buildability_verdict": "medium",
+    "main_blocker": "how API keys are issued (self-serve vs contact) isn't stated on the reference page \u2014 verify pricing/access",
+    "evidence_url": "https://docs.consensus.app",
+    "confidence": 0.6,
+    "mcp": "first_party"
+  },
+  "95": {
+    "id": "95",
+    "name": "Reducto",
+    "category": "AI Research and Media",
+    "hint_url": "https://reducto.ai",
+    "source_url": "https://docs.reducto.ai",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Document parse/extract/split/classify/edit REST API with SDKs, CLI, pipelines, webhooks, and a first-party Reducto MCP Server; Studio playground",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "credit-based billing; enterprise features (on-prem, VPC) are sales-led but the API itself is self-serve",
+    "evidence_url": "https://docs.reducto.ai",
+    "confidence": 0.9,
+    "mcp": "first_party"
+  },
+  "96": {
+    "id": "96",
+    "name": "Devin",
+    "category": "AI Research and Media",
+    "hint_url": "https://docs.devin.ai",
+    "source_url": "https://docs.devin.ai",
+    "docs_like": false,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Devin API (create/manage sessions programmatically), CLI, integrations (Slack/GitHub/Jira/Linear), MCP marketplace and a Devin MCP",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "paid subscription required; API drives an agent product rather than exposing granular data resources",
+    "evidence_url": "https://docs.devin.ai",
+    "confidence": 0.75,
+    "mcp": "first_party"
+  },
+  "97": {
+    "id": "97",
+    "name": "higgsfield",
+    "category": "AI Research and Media",
+    "hint_url": "https://higgsfield.ai",
+    "source_url": "https://docs.higgsfield.ai",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Async generative-media REST API (images, video, audio, 3D) with polling + webhooks, SDKs, and self-serve API keys in Higgsfield Cloud",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "async job lifecycle (submit \u2192 poll/webhook) needs slightly more plumbing than sync REST",
+    "evidence_url": "https://docs.higgsfield.ai",
+    "confidence": 0.85,
+    "mcp": "none"
+  },
+  "98": {
+    "id": "98",
+    "name": "Mermaid CLI",
+    "category": "AI Research and Media",
+    "hint_url": "https://github.com/mermaid-js/mermaid-cli",
+    "source_url": "https://github.com/mermaid-js/mermaid-cli",
+    "docs_like": false,
+    "auth_methods": [
+      "none_public"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "Open-source npm CLI (mmdc) rendering Mermaid diagrams to SVG/PNG/PDF via headless Chromium \u2014 a local tool, not a hosted API",
+    "mcp_exists": false,
+    "buildability_verdict": "medium",
+    "main_blocker": "no hosted API \u2014 integration means bundling the CLI + Chromium in your own execution environment",
+    "evidence_url": "https://github.com/mermaid-js/mermaid-cli",
+    "confidence": 0.5,
+    "mcp": "none"
+  },
+  "99": {
+    "id": "99",
+    "name": "YouTube Transcript",
+    "category": "AI Research and Media",
+    "hint_url": "https://transcriptapi.com",
+    "source_url": "https://transcriptapi.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API v2 (transcripts, search, channels, playlists) with bearer keys, free tier, and a first-party 'YouTube MCP' + agent skills",
+    "mcp_exists": true,
+    "buildability_verdict": "easy",
+    "main_blocker": "third-party scraper of YouTube \u2014 ToS/stability risk sits with the vendor",
+    "evidence_url": "https://transcriptapi.com/docs",
+    "confidence": 0.85,
+    "verified_by_agent": true,
+    "mcp": "first_party"
+  },
+  "100": {
+    "id": "100",
+    "name": "Grain",
+    "category": "AI Research and Media",
+    "hint_url": "https://grain.com",
+    "source_url": "https://developers.grain.com",
+    "docs_like": true,
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve_or_gated": "self_serve",
+    "api_surface": "REST API v2: recordings, transcripts (JSON/text), upload/download, tags, sharing, webhooks; PATs from settings or workspace tokens + OAuth2",
+    "mcp_exists": false,
+    "buildability_verdict": "easy",
+    "main_blocker": "none",
+    "evidence_url": "https://developers.grain.com",
+    "confidence": 0.9,
+    "mcp": "none"
+  }
+}

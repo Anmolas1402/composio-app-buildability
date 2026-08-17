@@ -1,0 +1,26 @@
+# Fetched page text — regenerable with `python3 fetch.py` (~1 min)
+pages/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Secrets / local env
+.env
+.env.*
+!.env.example
+
+# Scratch + editor + OS
+*.tmp
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Deliberately tracked (do not ignore):
+#   results.json, results_firstpass.json, corrections.json,
+#   fetch_log.json, needs_human.json, verification/, index.html
