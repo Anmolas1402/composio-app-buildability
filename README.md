@@ -7,7 +7,11 @@ auth model, whether a developer can self-serve credentials, whether an MCP serve
 exists, and the real blocker. Every claim carries an evidence URL and a self-reported
 confidence score. A 20-app verification sample puts claim accuracy at **92.5%**.
 
-**→ Open [`index.html`](index.html) for the full findings** (single file, works offline).
+### → **[Live report: anmolas1402.github.io/composio-app-buildability](https://anmolas1402.github.io/composio-app-buildability/)**
+
+Or open [`index.html`](index.html) locally — it's a single file with all data embedded, so it
+works offline straight from disk.
+
 Anmol Sethi · [github.com/Anmolas1402](https://github.com/Anmolas1402) ·
 [linkedin.com/in/anmol-sethi-79ba03228](https://linkedin.com/in/anmol-sethi-79ba03228)
 
